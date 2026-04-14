@@ -9,6 +9,8 @@ import { AuthorAndAffiliations, AuthorsList } from './Authors.js';
 import { LaunchButton } from './LaunchButton.js';
 
 import { PencilSquareIcon } from '@heroicons/react/24/outline';
+import { PlayIcon } from '@heroicons/react/24/outline';
+// import { ViewColumnsIcon } from '@heroicons/react/24/outline';
 
 function ExternalOrInternalLink({
   to,
@@ -178,6 +180,24 @@ export function EditLink({ editUrl }: { editUrl?: string }) {
   );
 }
 
+export function SplitView() {
+  return (
+    <a
+      href="https://example.com/"
+      title="Split View"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="myst-fm-edit-link text-inherit hover:text-inherit"
+    >
+      <PlayIcon
+        width="1.25rem"
+        height="1.25rem"
+        className="myst-fm-edit-icon inline-block mr-1 opacity-60 hover:opacity-100"
+      />
+    </a>
+  );
+}
+
 export function Journal({
   venue,
   volume,
@@ -295,6 +315,7 @@ export function FrontmatterBlock({
             </div>
           )}
           <EditLink editUrl={edit_url ?? undefined} />
+          <SplitView />
           {!hideExports && <DownloadsDropdown exports={(downloads ?? exports) as any} />}
           {!hideLaunch && thebe && location && <LaunchButton thebe={thebe} location={location} />}
         </div>
