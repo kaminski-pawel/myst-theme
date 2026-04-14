@@ -26,6 +26,8 @@ import UNKNOWN_MYST_RENDERERS from './unknown.js';
 
 export { Block } from './block.js';
 export { CopyIcon, HoverPopover, Tooltip, LinkCard } from './components/index.js';
+export { SplitView } from './components/SplitView.js';
+export type { SplitViewProps } from './components/SplitView.js';
 export { CodeBlock } from './code.js';
 export { HashLink, scrollToElement } from './hashLink.js';
 export { Admonition, AdmonitionKind } from './admonitions.js';
